@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Burger Republic — Kitchen &amp; Grill</title>
+  <meta name="description" content="Burger Republic Kitchen &amp; Grill. Not just a burger — a republic. Bold flavours, fresh ingredients, unforgettable bites.">
+  <meta name="theme-color" content="#080808">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/favicon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Burger Republic">
+  <meta property="og:title" content="Burger Republic — Kitchen &amp; Grill">
+  <meta property="og:description" content="Not just a burger. A republic. Bold flavours, fresh ingredients, unforgettable bites.">
+  <meta property="og:image" content="assets/img/hero-poster-logo.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Burger Republic — Kitchen & Grill",
+    "servesCuisine": "Burgers",
+    "sameAs": ["https://www.instagram.com/the_burger_republic/"]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/hero-poster.jpg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" data-nav>
+    <div class="nav__inner">
+      <a class="nav__logo" href="#top" aria-label="Burger Republic — home">
+        <img src="assets/img/logo.webp" alt="Burger Republic Kitchen &amp; Grill" width="1190" height="555">
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#top" data-navlink="top">Home</a>
+        <a href="#menu" data-navlink="menu">Our Menu</a>
+        <a href="#story" data-navlink="story">Our Story</a>
+        <a href="#find" data-navlink="find">Find Us</a>
+      </nav>
+      <div class="nav__end">
+        <a class="icon-link" href="https://www.instagram.com/the_burger_republic/" target="_blank" rel="noopener" aria-label="Burger Republic on Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" class="fill"/></svg>
+        </a>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle>
+          <span class="sr-only">Open menu</span><span class="nav__toggle-bar"></span><span class="nav__toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" hidden data-mobile-menu>
+    <nav aria-label="Mobile">
+      <a href="#top"><span>01</span>Home</a>
+      <a href="#menu"><span>02</span>Our Menu</a>
+      <a href="#story"><span>03</span>Our Story</a>
+      <a href="#find"><span>04</span>Find Us</a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <a href="https://www.instagram.com/the_burger_republic/" target="_blank" rel="noopener">@the_burger_republic</a>
+      <span>Kitchen &amp; Grill</span>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top" aria-label="Introduction">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="hero__media" data-hero-media>
+        <video class="hero__video" data-hero-video
+               autoplay muted loop playsinline disablepictureinpicture disableremoteplayback
+               preload="metadata" poster="assets/img/hero-poster.jpg"
+               width="720" height="1280" aria-hidden="true" tabindex="-1">
+          <source src="assets/video/burger-republic-hero.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="hero__shade" aria-hidden="true"></div>
+
+      <div class="hero__content container">
+        <h1 class="hero__title">
+          <span class="line"><span class="hero__kicker">Not just a burger.</span></span>
+          <span class="line"><span class="hero__big">A Republic<em>.</em></span></span>
+        </h1>
+        <p class="hero__sub reveal-hero" style="--d:.9s">Bold flavours. Fresh ingredients. Unforgettable bites.</p>
+        <div class="hero__ctas reveal-hero" style="--d:1.05s">
+          <a class="btn btn--solid" href="#menu">Explore the menu</a>
+          <a class="btn btn--ghost" href="#find">Find us</a>
+        </div>
+      </div>
+
+      <div class="hero__foot container" aria-hidden="false">
+        <span class="hero__scroll reveal-hero" style="--d:1.4s" aria-hidden="true"><i></i>Scroll</span>
+        <button class="hero__pause reveal-hero" style="--d:1.4s" type="button" data-video-toggle aria-label="Pause background animation">
+          <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg>
+          <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ============ STORY ============ -->
+    <section class="story section" id="story" aria-labelledby="story-title">
+      <div class="container">
+        <p class="eyebrow reveal">Our Story</p>
+        <div class="story__head">
+          <h2 class="display reveal" id="story-title">Built around<br>great burgers.</h2>
+          <div class="story__copy reveal" style="--d:.15s">
+            <p class="lead">Burger Republic is a kitchen and grill with one obsession: the burger, done properly.</p>
+            <p>Bold flavours, fresh ingredients and bites worth coming back for — served without fuss, in a place that feels like yours.</p>
+          </div>
+        </div>
+
+        <div class="story__gallery">
+          <figure class="photo photo--tall reveal-img" data-photo="story-burger.jpg" data-parallax="0.06">
+            <figcaption>The burger</figcaption>
+          </figure>
+          <figure class="photo photo--wide reveal-img" data-photo="story-grill.jpg" data-parallax="-0.04" style="--d:.15s">
+            <figcaption>From the grill</figcaption>
+          </figure>
+          <p class="story__note reveal" style="--d:.2s"><em>Kitchen &amp; Grill</em> — every order made to be remembered.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MANIFESTO ============ -->
+    <section class="manifesto" aria-label="Defend quality">
+      <div class="manifesto__inner container">
+        <span class="manifesto__word reveal" data-parallax="-0.05">Defend</span>
+        <img class="manifesto__emblem reveal" src="assets/img/emblem.webp" alt="Burger Republic emblem: a raised fist holding a burger, with the words Defend Quality" width="509" height="509" loading="lazy" decoding="async">
+        <span class="manifesto__word reveal" data-parallax="0.05">Quality</span>
+      </div>
+    </section>
+
+    <!-- ============ MENU ============ -->
+    <section class="menu section" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow reveal">Our Menu</p>
+          <h2 class="display reveal" id="menu-title">The menu.</h2>
+          <p class="section-head__aside reveal" style="--d:.1s">Five chapters. One republic.<br><span class="ph-note">Menu items and prices to be added.</span></p>
+        </div>
+
+        <ol class="menu-index" data-menu-index>
+          <li class="menu-row reveal" data-preview="menu-burgers.jpg">
+            <button class="menu-row__head" type="button" aria-expanded="false" aria-controls="m-burgers">
+              <span class="menu-row__num">01</span><span class="menu-row__name">Burgers</span><span class="menu-row__plus" aria-hidden="true"></span>
+            </button>
+            <div class="menu-row__body" id="m-burgers" role="region" aria-label="Burgers" hidden>
+              <ul class="menu-items">
+                <li><span class="ph">[Burger name]</span><i></i><span class="ph">[Price]</span><small class="ph">[Short description]</small></li>
+                <li><span class="ph">[Burger name]</span><i></i><span class="ph">[Price]</span><small class="ph">[Short description]</small></li>
+                <li><span class="ph">[Burger name]</span><i></i><span class="ph">[Price]</span><small class="ph">[Short description]</small></li>
+              </ul>
+            </div>
+          </li>
+          <li class="menu-row reveal" data-preview="menu-sides.jpg">
+            <button class="menu-row__head" type="button" aria-expanded="false" aria-controls="m-sides">
+              <span class="menu-row__num">02</span><span class="menu-row__name">Sides</span><span class="menu-row__plus" aria-hidden="true"></span>
+            </button>
+            <div class="menu-row__body" id="m-sides" role="region" aria-label="Sides" hidden>
+              <ul class="menu-items">
+                <li><span class="ph">[Side name]</span><i></i><span class="ph">[Price]</span><small class="ph">[Short description]</small></li>
+                <li><span class="ph">[Side name]</span><i></i><span class="ph">[Price]</span><small class="ph">[Short description]</small></li>
+              </ul>
+            </div>
+          </li>
+          <li class="menu-row reveal" data-preview="menu-loaded-fries.jpg">
+            <button class="menu-row__head" type="button" aria-expanded="false" aria-controls="m-loaded">
+              <span class="menu-row__num">03</span><span class="menu-row__name">Loaded Fries</span><span class="menu-row__plus" aria-hidden="true"></span>
+            </button>
+            <div class="menu-row__body" id="m-loaded" role="region" aria-label="Loaded Fries" hidden>
+              <ul class="menu-items">
+                <li><span class="ph">[Loaded fries name]</span><i></i><span class="ph">[Price]</span><small class="ph">[Short description]</small></li>
+                <li><span class="ph">[Loaded fries name]</span><i></i><span class="ph">[Price]</span><small class="ph">[Short description]</small></li>
+              </ul>
+            </div>
+          </li>
+          <li class="menu-row reveal" data-preview="menu-appetizers.jpg">
+            <button class="menu-row__head" type="button" aria-expanded="false" aria-controls="m-apps">
+              <span class="menu-row__num">04</span><span class="menu-row__name">Appetizers</span><span class="menu-row__plus" aria-hidden="true"></span>
+            </button>
+            <div class="menu-row__body" id="m-apps" role="region" aria-label="Appetizers" hidden>
+              <ul class="menu-items">
+                <li><span class="ph">[Appetizer name]</span><i></i><span class="ph">[Price]</span><small class="ph">[Short description]</small></li>
+                <li><span class="ph">[Appetizer name]</span><i></i><span class="ph">[Price]</span><small class="ph">[Short description]</small></li>
+              </ul>
+            </div>
+          </li>
+          <li class="menu-row reveal" data-preview="menu-sandwiches.jpg">
+            <button class="menu-row__head" type="button" aria-expanded="false" aria-controls="m-sandwiches">
+              <span class="menu-row__num">05</span><span class="menu-row__name">Sandwiches</span><span class="menu-row__plus" aria-hidden="true"></span>
+            </button>
+            <div class="menu-row__body" id="m-sandwiches" role="region" aria-label="Sandwiches" hidden>
+              <ul class="menu-items">
+                <li><span class="ph">[Sandwich name]</span><i></i><span class="ph">[Price]</span><small class="ph">[Short description]</small></li>
+                <li><span class="ph">[Sandwich name]</span><i></i><span class="ph">[Price]</span><small class="ph">[Short description]</small></li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+
+        <!-- Floating preview that follows the cursor on desktop -->
+        <div class="menu-preview" aria-hidden="true" data-menu-preview><div class="menu-preview__img"></div></div>
+
+        <div class="menu__cta reveal">
+          <a class="btn btn--solid btn--lg" href="menu.html">View full menu</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SIGNATURE ============ -->
+    <section class="signature" id="signature" aria-labelledby="sig-title">
+      <div class="container signature__head">
+        <p class="eyebrow reveal">Signature</p>
+        <h2 class="display reveal" id="sig-title">Made to be<br>remembered.</h2>
+      </div>
+
+      <div class="signature__grid container">
+        <figure class="photo sig sig--hero reveal-img" data-photo="food-burger.jpg">
+          <figcaption><span>01</span>Burgers</figcaption>
+        </figure>
+        <figure class="photo sig sig--a reveal-img" data-photo="food-cheese.jpg" data-parallax="0.05">
+          <figcaption><span>02</span>Melted cheese</figcaption>
+        </figure>
+        <figure class="photo sig sig--b reveal-img" data-photo="food-fries.jpg" style="--d:.12s">
+          <figcaption><span>03</span>Crispy fries</figcaption>
+        </figure>
+        <figure class="photo sig sig--c reveal-img" data-photo="food-loaded.jpg">
+          <figcaption><span>04</span>Loaded dishes</figcaption>
+        </figure>
+        <figure class="photo sig sig--d reveal-img" data-photo="food-mozzarella.jpg" data-parallax="-0.05" style="--d:.12s">
+          <figcaption><span>05</span>Mozzarella bricks</figcaption>
+        </figure>
+        <figure class="photo sig sig--e reveal-img" data-photo="food-signature.jpg">
+          <figcaption><span>06</span>Signature creations</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="experience section" id="experience" aria-labelledby="exp-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow reveal">The Republic</p>
+          <h2 class="display reveal" id="exp-title">Welcome to<br>the republic.</h2>
+          <p class="section-head__aside reveal" style="--d:.1s">The room, the grill, the people who run it and the people who keep coming back.</p>
+        </div>
+
+        <div class="exp-grid">
+          <figure class="photo exp exp--1 reveal-img" data-photo="place-interior.jpg" data-parallax="0.04"><figcaption>The room</figcaption></figure>
+          <figure class="photo exp exp--2 reveal-img" data-photo="place-grill.jpg" style="--d:.1s"><figcaption>The grill</figcaption></figure>
+          <figure class="photo exp exp--3 reveal-img" data-photo="place-team.jpg" data-parallax="-0.04"><figcaption>The team</figcaption></figure>
+          <figure class="photo exp exp--4 reveal-img" data-photo="place-guests.jpg" style="--d:.1s"><figcaption>Our guests</figcaption></figure>
+          <figure class="photo exp exp--5 reveal-img" data-photo="place-dining.jpg" style="--d:.2s"><figcaption>At the table</figcaption></figure>
+        </div>
+
+        <a class="ig-cta reveal" href="https://www.instagram.com/the_burger_republic/" target="_blank" rel="noopener">
+          <span class="ig-cta__label">Follow the republic</span>
+          <span class="ig-cta__handle">@the_burger_republic</span>
+          <span class="ig-cta__arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ FIND US ============ -->
+    <section class="find section" id="find" aria-labelledby="find-title">
+      <div class="container find__grid">
+        <div class="find__info">
+          <p class="eyebrow reveal">Find Us</p>
+          <h2 class="display reveal" id="find-title">Come<br>hungry.</h2>
+
+          <dl class="details">
+            <div class="reveal">
+              <dt>Address</dt>
+              <dd><span class="ph">[Full restaurant address]</span></dd>
+            </div>
+            <div class="reveal">
+              <dt>Opening hours</dt>
+              <dd>
+                <ul class="hours">
+                  <li><span>Monday – Thursday</span><span class="ph">[Hours]</span></li>
+                  <li><span>Friday – Saturday</span><span class="ph">[Hours]</span></li>
+                  <li><span>Sunday</span><span class="ph">[Hours]</span></li>
+                </ul>
+              </dd>
+            </div>
+            <div class="reveal">
+              <dt>Phone</dt>
+              <dd><span class="ph">[Phone number]</span></dd>
+            </div>
+            <div class="reveal">
+              <dt>Instagram</dt>
+              <dd><a class="text-link" href="https://www.instagram.com/the_burger_republic/" target="_blank" rel="noopener">@the_burger_republic</a></dd>
+            </div>
+          </dl>
+
+          <div class="find__ctas reveal">
+            <!-- Replace href with the Google Maps link for the restaurant, then remove aria-disabled. -->
+            <a class="btn btn--solid" href="#find" aria-disabled="true" data-placeholder-link>Get directions</a>
+            <a class="btn btn--ghost" href="https://www.instagram.com/the_burger_republic/" target="_blank" rel="noopener">Message us</a>
+          </div>
+          <p class="ph-note reveal">Directions link, address, hours and phone to be confirmed.</p>
+        </div>
+
+        <!-- Replace this block with a Google Maps embed (iframe) once the address is confirmed. -->
+        <div class="find__map reveal-img" role="img" aria-label="Map placeholder">
+          <div class="map-art" aria-hidden="true">
+            <svg viewBox="0 0 600 700" preserveAspectRatio="xMidYMid slice">
+              <g class="map-roads">
+                <path d="M-20 140 C 160 180, 260 90, 620 160"/>
+                <path d="M-20 420 C 140 380, 330 470, 620 400"/>
+                <path d="M120 -20 C 150 240, 90 460, 160 720"/>
+                <path d="M420 -20 C 380 200, 470 480, 430 720"/>
+                <path d="M-20 600 L 620 520" class="thin"/>
+                <path d="M260 -20 L 300 720" class="thin"/>
+                <path d="M-20 280 L 620 300" class="thin"/>
+              </g>
+            </svg>
+            <span class="map-pin"><img src="assets/img/favicon.png" alt="" width="40" height="40"></span>
+          </div>
+          <span class="map-label">Map — placeholder</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <img src="assets/img/logo.webp" alt="Burger Republic" width="1190" height="555" loading="lazy">
+        </div>
+        <nav class="footer__col" aria-label="Footer">
+          <h3>Explore</h3>
+          <a href="#top">Home</a>
+          <a href="#menu">Our Menu</a>
+          <a href="#story">Our Story</a>
+          <a href="#find">Find Us</a>
+        </nav>
+        <div class="footer__col">
+          <h3>Visit</h3>
+          <span class="ph">[Full restaurant address]</span>
+          <span class="ph">[Phone number]</span>
+        </div>
+        <div class="footer__col">
+          <h3>Follow</h3>
+          <a href="https://www.instagram.com/the_burger_republic/" target="_blank" rel="noopener">Instagram</a>
+          <span class="muted">@the_burger_republic</span>
+        </div>
+      </div>
+      <div class="footer__word" aria-hidden="true">Republic</div>
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> Burger Republic — Kitchen &amp; Grill</span>
+        <a href="#top" class="to-top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
